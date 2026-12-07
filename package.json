@@ -56,6 +56,7 @@
     "./vite/types": "./lib/vite.types.mjs"
   },
   "scripts": {
+    "prepack": "pnpm gen-presets && obuild",
     "build": "pnpm gen-presets && obuild",
     "dev": "pnpm -C playground dev",
     "dev:build": "pnpm -C playground build",
